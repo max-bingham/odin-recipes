@@ -1,0 +1,10 @@
+/* the asterix is the global selector 
+* {
+    color:blueviolet;
+}
+
+this rule changes the color of all div elements to royalblue 
+div {
+    color:royalblue;
+}
+*/

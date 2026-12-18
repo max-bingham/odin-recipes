@@ -8,3 +8,9 @@ div {
     color:royalblue;
 }
 */
+
+/* this rule acts to centre images */
+img {
+    display: block;
+    margin: auto;
+}

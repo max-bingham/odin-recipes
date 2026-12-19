@@ -1,16 +1,16 @@
-/* the asterix is the global selector 
+/* Use outlines to help understand the box model */
 * {
-    color:blueviolet;
+    /* outline: 2px solid rgba(78, 78, 78, 0.39); */
+    /* Use a less ugly font-family for all elements */
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 2px;
+    margin: 20px;
+    background-color: rgb(36, 36, 36);
+    color: white;
+    box-sizing: border-box;
 }
 
-this rule changes the color of all div elements to royalblue 
-div {
-    color:royalblue;
-}
-*/
-
-/* this rule acts to centre images */
-img {
-    display: block;
-    margin: auto;
-}
+/* Normally, we can interpret all elements as boxes 
+we can often use box-sizing: border-box; to reinforce this 
+if we want different types of boxes to be formatted differently 
+then we would assign those different boxes different classes or IDs */

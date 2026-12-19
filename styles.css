@@ -4,6 +4,7 @@
     /* Use a less ugly font-family for all elements */
     font-family: Arial, Helvetica, sans-serif;
     padding: 2px;
+    border: 2px solid red;
     margin: 20px;
     background-color: rgb(36, 36, 36);
     color: white;
